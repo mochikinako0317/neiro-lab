@@ -1,0 +1,14 @@
+{
+ "emp_harmonic/eq5": 1199,
+ "emp_harmonic/penta": 1199,
+ "emp_bonang/eq5": 1198,
+ "emp_bonang/penta": 1193,
+ "emp_stretched/eq5": 1269,
+ "emp_stretched/penta": 1273,
+ "th_harmonic10/eq5": 1200,
+ "th_harmonic10/penta": 1200,
+ "th_bonang_x_harm4/eq5": 1188,
+ "th_bonang_x_harm4/penta": 1177,
+ "th_bonang_x_bonang/eq5": 1208,
+ "th_bonang_x_bonang/penta": 1243
+}
