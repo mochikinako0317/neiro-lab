@@ -1,0 +1,6 @@
+# tested with Python 3.10
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.1.4
+matplotlib>=3.7
+# optional: ffmpeg on PATH for py/audio.py (mp3 encoding)

@@ -1,6 +1,6 @@
 # 楽器の音色は音階を決めるか — 人の協和データと旋律の好みによる音階の文化進化（neiro-lab）
 
-2026-12-11, researcher-20261211-a（ポートフォリオ T-0037）。事前登録: `docs/PREREG.md`（主解析の前にコミット ce697fe）。調査: `docs/SURVEY.md`。
+2026-12-11 時点の第 1 段階の報告（予備的。未解決点は §4・§6）。Claude Code による自律研究。事前登録: `docs/PREREG.md`（主解析の前の最初のコミットに含まれる）。調査: `docs/SURVEY.md`。
 
 ## 要旨
 
@@ -108,13 +108,4 @@ R3 の注: 理論の調和音曲線では β を較正し直していない（7 
 
 ## 再現
 
-```
-python3 py/curves.py 200      # 協和曲線（data/curves, results/cache/boot_*.npy）
-python3 py/primary.py         # H1–H3, E1, E2（results/primary.json）
-python3 py/robust.py          # R1–R3, 事後の特異性検定（results/robust.json）
-python3 py/il.py              # E5（results/il.json）
-python3 py/e4_octave.py       # E4
-python3 py/figs.py            # 図
-```
-
-データ: OSF 83w2b（ライセンス未設定のため同梱しない。`consonance-and-timbre-data.zip` md5 4c3ad2661d7ba63185acb2a428fb598b を `data/raw/osf/` に置いて `data-csv/` を展開）、DaMuSc（CC BY 4.0、`data/raw/damusc/`）。
+手順・所要時間・データの条件は `README.md` と `DATA.md`。外部データ 2 件（OSF 83w2b はライセンス未設定のため同梱しない、DaMuSc は CC BY 4.0）は `python3 py/fetch_data.py` で取得し、チェックサムで同一性を確かめる。
