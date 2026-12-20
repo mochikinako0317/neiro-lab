@@ -1,0 +1,138 @@
+{
+ "beta_7": 92.36708571873861,
+ "H7a": {
+  "mean": 0.8229402755328392,
+  "ci": [
+   -0.015586382913224823,
+   1.5052890253980977
+  ],
+  "n_cultures": 10,
+  "per_culture": {
+   "Bakwese": 1.63,
+   "Burma": 0.163,
+   "Cambodia": -0.032,
+   "Chopi": 2.097,
+   "Gambia": 0.642,
+   "Ghana": -2.272,
+   "Mali": 1.834,
+   "Malinke": 1.158,
+   "Myanmar": 1.968,
+   "Thai": 1.041
+  }
+ },
+ "H7c": {
+  "mean": 2.3664411196345343,
+  "ci": [
+   1.1017803506290704,
+   3.4518403824194763
+  ],
+  "n_cultures": 10,
+  "per_culture": {
+   "Bakwese": 2.819,
+   "Burma": 0.674,
+   "Cambodia": 2.649,
+   "Chopi": 4.604,
+   "Gambia": 0.851,
+   "Ghana": -2.04,
+   "Mali": 3.292,
+   "Malinke": 3.156,
+   "Myanmar": 4.454,
+   "Thai": 3.206
+  }
+ },
+ "B7_means": {
+  "harm_c": 6.9916148763395825,
+  "bar_x_bar": 7.814555151872422,
+  "bar_x_harm6": 7.965133219938875,
+  "bar3_x_bar3": 6.734360006532913,
+  "bardecay_x_bardecay": 6.75284944022186,
+  "ponglang_x_ponglang": 6.472365094671209,
+  "saron_x_saron": 4.319864703743843,
+  "bxb_c": 3.493342165202292,
+  "melody": 5.448114032237889
+ },
+ "H7b": {
+  "mean": 0.22781870941658366,
+  "ci": [
+   -0.39963775335050267,
+   0.9486018763488863
+  ],
+  "n_cultures": 16
+ },
+ "H7_verdict": "不支持",
+ "H8": {
+  "n_used": 14,
+  "rho1": -0.33703415950591303,
+  "ci": [
+   -0.528566109503624,
+   -0.1777557139745615
+  ],
+  "reject_step_only": true,
+  "pred_inside": {
+   "exchangeable_step_only": false,
+   "note_jitter": true,
+   "harm_c": true,
+   "bar_x_bar": true,
+   "bar_x_harm6": true,
+   "melody_only": false
+  }
+ },
+ "H10": {
+  "L_hat": 50.11872336272725,
+  "delta": 0.7115808971046513,
+  "ci": [
+   -0.8698614561022884,
+   1.2646347357320402
+  ]
+ },
+ "R6": {
+  "bar_x_harm6": 0.9735183435992905,
+  "bar3_x_bar3": -0.2572548698066709,
+  "bardecay_x_bardecay": -0.23876543611772263,
+  "ponglang_x_ponglang": -0.5192497816683741
+ },
+ "R7_noThai": {
+  "mean": 0.7986938485506174,
+  "ci": [
+   -0.1443620501773127,
+   1.564274079269704
+  ],
+  "n_cultures": 9
+ },
+ "E10_B7_bar_minus_bxb": {
+  "mean": 4.32121298667013,
+  "ci": [
+   2.943536046816031,
+   5.580669165950112
+  ],
+  "n_cultures": 10,
+  "per_culture": {
+   "Bakwese": 5.096,
+   "Burma": 1.418,
+   "Cambodia": 4.274,
+   "Chopi": 7.293,
+   "Gambia": 2.568,
+   "Ghana": 0.637,
+   "Mali": 5.549,
+   "Malinke": 4.995,
+   "Myanmar": 6.968,
+   "Thai": 4.416
+  }
+ },
+ "E11_k5_idiophones": {
+  "n": 4,
+  "cultures": [
+   "Banyoro",
+   "Cambodia",
+   "South Pacific"
+  ],
+  "bar_minus_harm": -2.1321376329136927
+ },
+ "E12_pelog": {
+  "saron_x_saron": 3.76248678866032,
+  "harm_c": 1.1941732382601293,
+  "bxb_c": 0.3649011796915816,
+  "bar_x_bar": 1.084781543373475,
+  "melody": 3.015140126063481
+ }
+}

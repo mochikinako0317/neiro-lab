@@ -72,6 +72,21 @@ bonang curve (measured: 94% / 92%).
 - Still unexplained: slendro's stretched period (1213 cents), and pelog (whose
   positions sit near a 9-EDO lattice; consonance makes the fit worse).
 
+
+## T-0045 (2026-12-20, third preregistration): idiophone spectra and 7-note scales
+
+Equal-heptatonic xylophone scales (Thailand, Myanmar, Cambodia, West Africa,
+Mozambique; 16 scales, 10 culture labels in DaMuSc) were predicted from an
+ideal-bar spectrum (1 : 2.76 : 5.40 : 8.93; Sethares links the Thai renat to
+7-TET). Preregistered result: **not supported**. Bar − harmonic +0.82
+[−0.02, 1.51] nats/scale (culture mean); the effect flips sign with realistic
+bar spectra (3 partials, decaying amplitudes, measured pong lang). Step-only
+models are again rejected by the adjacent-step correlation (ρ1 = −0.34
+[−0.53, −0.18] vs −1/6). Post hoc, one quantity (the curve's equal-k
+component A_k) orders the fits across 7-note scales, slendro and pelog. Saron
+spectra with a strong 9-fold component are the first consonance curves that
+beat melody-only on pelog (+0.75 to +1.01), which is a lead for later work, not a finding.
+
 ## Limitations (important)
 
 1. **Specificity is moderate.** 12–14% of surrogate curves (phase-randomised or
@@ -107,6 +122,8 @@ python3 py/stage2.py          # H4-H6, R4, R5 -> results/stage2.json ~4 min
 python3 py/stage2_explore.py  # E6-E8 ~3 min
 python3 py/e8_mech.py; python3 py/e8_random.py 300   # ~15 min
 python3 py/figs2.py
+# T-0045
+python3 py/t45_pred.py; python3 py/t45.py; python3 py/t45_posthoc.py; python3 py/figs_t45.py   # ~8 min
 ```
 
 Single-threaded numpy is enough (tested with `OMP_NUM_THREADS=2`, < 1.5 GB RAM).
