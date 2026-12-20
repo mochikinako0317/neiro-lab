@@ -1,0 +1,96 @@
+{
+ "E6_best_period_eq5": {
+  "emp_harmonic": 1199,
+  "emp_bonang": 1198,
+  "emp_pure": 1188,
+  "emp_stretched": 1269,
+  "emp_compressed": 1150,
+  "comp_harmonic": 1199,
+  "comp_bonang_x_harm4": 1193,
+  "comp_bxb": 1201,
+  "th_harmonic10": 1200,
+  "th_bonang_x_bonang": 1208
+ },
+ "E6_slendro_period_median": 1213.0,
+ "E8_A5_over_sd": {
+  "emp_harmonic": 0.3561798658303569,
+  "emp_bonang": 0.8274995329450778,
+  "emp_pure": 0.2712725071768792,
+  "emp_stretched": 0.4505145595388687,
+  "emp_compressed": -0.04317942092139775,
+  "comp_harmonic": 0.5259587756939168,
+  "comp_bonang_x_harm4": 0.9804846622664172,
+  "comp_bxb": 0.7762355673510513,
+  "th_harmonic10": 0.27542813340493705,
+  "th_bonang_x_bonang": 0.29462265907245455
+ },
+ "E8_gain_on_S": {
+  "emp_harmonic": 0.4619406316845719,
+  "emp_bonang": 4.464927991889442,
+  "emp_pure": 1.5889980107336392,
+  "emp_stretched": 1.3859522514887863,
+  "emp_compressed": -0.6227797673088442,
+  "comp_harmonic": 3.2333287855523727,
+  "comp_bonang_x_harm4": 5.123944889821521,
+  "comp_bxb": 4.971024335189715,
+  "th_harmonic10": 1.9526360371678328,
+  "th_bonang_x_bonang": 2.14163911737247
+ },
+ "E8_surrogates": {
+  "n": 300,
+  "spearman_gain_A5": 0.9755308392315469,
+  "p": 4.3279616459121294e-198,
+  "r2_linear": 0.925159160187567,
+  "bonang_A5": 0.8274995329450778,
+  "frac_A5_ge_bonang": 0.09666666666666666,
+  "frac_gain_ge_bonang": 0.1,
+  "frac_gain_ge_among_A5_ge_bonang": 0.7241379310344828
+ },
+ "E8_spectrum_alignment": {
+  "bonang": [
+   0.8898425508478229,
+   [
+    0,
+    725,
+    949,
+    1165
+   ]
+  ],
+  "harmonic10_3db": [
+   0.6792237675080002,
+   [
+    0,
+    0,
+    702,
+    0,
+    386,
+    702,
+    969,
+    0,
+    204,
+    386
+   ]
+  ],
+  "harmonic4": [
+   0.9726177678361452,
+   [
+    0,
+    0,
+    702,
+    0
+   ]
+  ]
+ },
+ "E7_pelog_means": {
+  "bxb_c": 0.3649011796915816,
+  "harm_c": 1.1941732382601293,
+  "melody": 3.015140126063481
+ },
+ "E7_subset_fit": {
+  "pelog_rms9_median": 16.623388791660688,
+  "pelog_rms12_median": 23.757276006842748,
+  "null_rms9_median": 30.66659055273344,
+  "null_rms12_median": 22.07428182215895,
+  "n_pelog": 29
+ }
+}

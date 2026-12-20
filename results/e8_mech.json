@@ -1,0 +1,44 @@
+{
+ "A5_components": {
+  "harmonic": {
+   "roughness(-)": 0.4760810406094491,
+   "harmonicity": 0.6917196419628862
+  },
+  "bonang": {
+   "roughness(-)": 0.7701118906415423,
+   "harmonicity": 1.6232710652197082
+  },
+  "bonang_x_bonang": {
+   "roughness(-)": 0.5469008900318365,
+   "harmonicity": 1.4106031480013395
+  },
+  "pure": {
+   "roughness(-)": 0.09286551078794772,
+   "harmonicity": 0.3551989701106647
+  },
+  "stretched": {
+   "roughness(-)": 0.33268243149674537,
+   "harmonicity": 0.29007813652722536
+  },
+  "compressed": {
+   "roughness(-)": -0.02505262353468292,
+   "harmonicity": 0.5014028580354286
+  }
+ },
+ "D5": {
+  "harmonic": 0.26846596438684306,
+  "bonang": 0.9586150006330255,
+  "bonang_x_bonang": 0.8355494847330883,
+  "pure": NaN,
+  "stretched": -0.14212722286089355,
+  "compressed": -0.11539117781979816
+ },
+ "A5_total": {
+  "harmonic": 0.5259587756939168,
+  "bonang": 0.9804846622664172,
+  "bonang_x_bonang": 0.7762355673510513,
+  "pure": 0.14231158531883115,
+  "stretched": 0.3492681336474561,
+  "compressed": 0.006695227097386542
+ }
+}

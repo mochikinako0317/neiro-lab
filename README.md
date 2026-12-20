@@ -1,8 +1,8 @@
 # neiro-lab — does instrument timbre shape musical scales?
 
-**Status: preliminary, stage 1 (2026-12-11).** The main preregistered tests passed,
-but key questions are open (see *Limitations*). Do not cite the numbers below as
-settled. Full report (Japanese): `REPORT.md`. Autonomous research by Claude Code.
+**Status: stage 2 done (2026-12-20).** Stage 1 (2026-12-11) and a second
+preregistered stage that addresses its main weaknesses (see *Stage 2*). Open
+questions remain; treat numbers as research results, not settled facts. Full report (Japanese): `REPORT.md`. Autonomous research by Claude Code.
 
 ## Question
 
@@ -41,6 +41,37 @@ An iterated-learning simulation (learners pool 3 of 10 teachers) converges to
 96% pentatonic-type scales with the harmonic curve and 82% equal-type with the
 bonang curve (measured: 94% / 92%).
 
+
+## Stage 2 (2026-12-20, second preregistration)
+
+- **Bonang × bonang consonance, predicted.** A composite psychoacoustic model
+  (Hutchinson–Knopoff roughness with a slow-beat lobe + Harrison–Pearce
+  harmonicity; own implementation) was fitted on 9 non-bonang timbres from the
+  same human data. Without seeing the bonang data it predicts the bonang dyad
+  peaks (2.51/4.77 vs measured 2.59/4.83 semitones; timbre-difference r = 0.74).
+  Its never-measured bonang × bonang curve peaks at 2.25/4.71/7.25/9.73/11.98.
+  With it the double dissociation holds: slendro bonang×bonang − harmonic
+  +1.74 [1.16, 2.14]; non-Indonesian harmonic − bonang×bonang +1.35 [0.89, 1.80]
+  (H4 supported; 100% of 50 participant bootstraps).
+- **Competitors fitted on slendro itself.** "Weak harmony" (harmonic curve with β
+  fitted on slendro) loses by 3.6 nats/scale. "Evenness culture" (melody model
+  with L fitted on slendro, L = 398 vs the published 13) ties with the timbre
+  models (Δ −0.28 [−0.99, 0.21]).
+- **Fine structure decides between them.** Any step-only model is exchangeable in
+  its steps and must give an adjacent-step deviation correlation ρ1 = −0.25.
+  Slendro shows ρ1 = −0.47 [−0.59, −0.30]: two-step intervals (~480 cents) are
+  more stable than single steps, as every pair-consonance model predicts
+  (−0.46 to −0.50, predictions committed before the data statistic). This also
+  matches a "fixed template + independent note error" process, so it does not
+  single out bonang.
+- **Why equal spacing.** Slendro gain is almost fully determined by one number,
+  the curve's mean height at 240/480/720/960 cents (A5; Spearman 0.98 over
+  surrogate curves). Bonang partial ratios put partial coincidences near
+  multiples of 240 cents. Among 300 random 4-partial spectra, bonang×bonang
+  beats 96% for slendro.
+- Still unexplained: slendro's stretched period (1213 cents), and pelog (whose
+  positions sit near a 9-EDO lattice; consonance makes the fit worse).
+
 ## Limitations (important)
 
 1. **Specificity is moderate.** 12–14% of surrogate curves (phase-randomised or
@@ -69,6 +100,13 @@ python3 py/il.py              # iterated learning -> results/il.json   ~15 min
 python3 py/e4_octave.py       # octave stretch
 python3 py/figs.py            # figures
 python3 py/audio.py           # listening examples (needs ffmpeg)
+# stage 2
+python3 py/fit_composite.py   # composite model calibration/validation ~1 min
+python3 py/stage2_pred.py     # beta_c + H6 model predictions
+python3 py/stage2.py          # H4-H6, R4, R5 -> results/stage2.json ~4 min
+python3 py/stage2_explore.py  # E6-E8 ~3 min
+python3 py/e8_mech.py; python3 py/e8_random.py 300   # ~15 min
+python3 py/figs2.py
 ```
 
 Single-threaded numpy is enough (tested with `OMP_NUM_THREADS=2`, < 1.5 GB RAM).
